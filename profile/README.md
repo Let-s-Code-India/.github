@@ -22,7 +22,21 @@
 
 <br/>
 
-[**Philosophy**](#-the-core-philosophy) &nbsp;•&nbsp; [**What We Build**](#-what-we-design--create) &nbsp;•&nbsp; [**How We Work**](#-how-we-work--learn) &nbsp;•&nbsp; [**Join Us**](#-join-and-contribute)
+[**Live Projects**](#-live-projects) &nbsp;•&nbsp; [**Philosophy**](#-the-core-philosophy) &nbsp;•&nbsp; [**What We Build**](#-what-we-plan-to-build) &nbsp;•&nbsp; [**How We Work**](#-how-we-work--learn) &nbsp;•&nbsp; [**Join Us**](#-join-and-contribute)
+
+</div>
+
+---
+
+## 🚀 Live Projects
+
+<div align="center">
+
+| Project | What it does | Link |
+|:---:|:---|:---:|
+| **SkillTube** | Discover and share AI skills, MCP servers, datasets, prompts, agents and tools | [Open](https://skilltube.ayushgiri-ai-21.workers.dev) |
+| **Veda AI** | 15 AI agents in an app on your phone or computer, using your free Groq API key | [View](https://github.com/Let-s-Code-India/Veda-AI) |
+| **WebMaster** | 25 specialist skills and one router for AI coding agents that build websites | [View](https://github.com/Let-s-Code-India/WebMaster) |
 
 </div>
 
@@ -34,21 +48,21 @@
 
 Most software today is built on top of pre-existing frameworks, libraries, and layers of abstraction. **Let's Code India** was founded on a different path: **pure engineering**.
 
-We don't restrict ourselves to a single language, tool, or domain. We build complete, independent digital tools from the bare ground up, learning, reverse-engineering, and innovating at every layer of computing.
+We don't restrict ourselves to a single language, tool, or domain. We aim to build complete, independent digital tools from the ground up, learning, reverse-engineering, and innovating at every layer of computing.
 
 <div align="center">
 
 | 🧱 Absolute Independence | 🔬 Deep System Mastery | 🌍 Open for Everyone |
 |:---:|:---:|:---:|
-| Building tools without relying on heavy external dependencies | Understanding every instruction, compiler phase, and architecture detail by writing it ourselves | A massive knowledge base where anyone can learn real engineering, contribute code, and grow |
+| Building tools without relying on heavy external dependencies | Understanding every instruction, compiler phase, and architecture detail by writing it ourselves | A growing knowledge base where anyone can learn real engineering, contribute code, and grow |
 
 </div>
 
 ---
 
-## ⚡ What We Design & Create
+## ⚡ What We Plan to Build
 
-Our work spans every corner of computer science and software development. No single area gets more weight than another; every branch below grows as curiosity and need lead us.
+Our goal is to explore every corner of computer science and software development. No single area gets more weight than another; every branch below grows as curiosity and need lead us.
 
 ```mermaid
 graph TD
@@ -122,7 +136,13 @@ Whether you are a low-level systems programmer, an AI enthusiast, an app develop
 
 ---
 
+## 🌍 Follow Us
+
 <div align="center">
+
+[**Instagram**](https://www.instagram.com/lets_code_india) &nbsp;•&nbsp; [**YouTube**](https://www.youtube.com/@let.scodeindia) &nbsp;•&nbsp; [**Telegram Channel**](https://t.me/let_s_code_india) &nbsp;•&nbsp; [**Telegram Chat**](https://t.me/let_s_code_india_chat) &nbsp;•&nbsp; [**Website**](https://let-s-code-india.github.io/)
+
+<br/>
 
 <img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-E61C24?style=flat-square" alt=""/><img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-F89A1C?style=flat-square" alt=""/><img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-FFD324?style=flat-square" alt=""/><img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-2DBF45?style=flat-square" alt=""/><img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-0B84FF?style=flat-square" alt=""/><img src="https://img.shields.io/badge/%20%20%20%20%20%20%20%20-8C33FD?style=flat-square" alt=""/>
 
