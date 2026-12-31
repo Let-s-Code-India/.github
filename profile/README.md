@@ -62,43 +62,14 @@ We don't restrict ourselves to a single language, tool, or domain. We aim to bui
 
 ## ⚡ What We Plan to Build
 
-Our goal is to explore every corner of computer science and software development. No single area gets more weight than another; every branch below grows as curiosity and need lead us.
+These are our long-term goals. We build them step by step, as curiosity and need lead us.
 
-```mermaid
-graph TD
-    A(["Let's Code India"]) --> B["System Layer"]
-    A --> C["Developer Engines"]
-    A --> D["Core Applications"]
-
-    B --> B1["Custom OS"]
-    B --> B2["Hardware Interfaces"]
-    B --> B3["Runtime Engines"]
-
-    C --> C1["Languages and Compilers"]
-    C --> C2["Integrated IDEs"]
-    C --> C3["Build Frameworks"]
-
-    D --> D1["Independent Web Browsers"]
-    D --> D2["Custom AI and LLMs"]
-    D --> D3["Developer Tools"]
-
-    classDef root fill:#8C33FD,stroke:#000,color:#fff,stroke-width:2px;
-    classDef sys fill:#E61C24,stroke:#000,color:#fff;
-    classDef dev fill:#0B84FF,stroke:#000,color:#fff;
-    classDef app fill:#2DBF45,stroke:#000,color:#fff;
-    class A root;
-    class B,B1,B2,B3 sys;
-    class C,C1,C2,C3 dev;
-    class D,D1,D2,D3 app;
-```
-
-<div align="center">
-
-| ⚙️ Systems & Infrastructure | 🛠️ Developer Tooling | 🧠 AI & Intelligent Systems | 🌐 Applications & Platforms |
-|:---:|:---:|:---:|:---:|
-| Low-level programming, operating concepts, runtimes, and core engines | Custom environments, language design, utilities, and build tools | Autonomous models, self-reliant tools, and modern algorithms | Browsers, frameworks, suite applications, and web technologies |
-
-</div>
+| Area | What we want to build |
+|:---|:---|
+| ⚙️ **Systems** | Operating system, runtimes, hardware interfaces |
+| 🛠️ **Developer Tools** | Programming languages, compilers, IDEs, build tools |
+| 🧠 **AI** | Our own AI models and LLMs, intelligent tools |
+| 🌐 **Applications** | Web browser, frameworks, apps and platforms |
 
 ---
 
