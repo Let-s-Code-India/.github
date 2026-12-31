@@ -111,7 +111,7 @@ Whether you are a low-level systems programmer, an AI enthusiast, an app develop
 
 <div align="center">
 
-[**Instagram**](https://www.instagram.com/lets_code_india) &nbsp;•&nbsp; [**YouTube**](https://www.youtube.com/@let.scodeindia) &nbsp;•&nbsp; [**Telegram Channel**](https://t.me/let_s_code_india) &nbsp;•&nbsp; [**Telegram Chat**](https://t.me/let_s_code_india_chat) &nbsp;•&nbsp; [**Website**](https://let-s-code-india.github.io/)
+[**Instagram**](https://www.instagram.com/lets_code_india) &nbsp;•&nbsp; [**YouTube**](https://www.youtube.com/@letscodeindiaorg) &nbsp;•&nbsp; [**Telegram Channel**](https://t.me/let_s_code_india) &nbsp;•&nbsp; [**Telegram Chat**](https://t.me/let_s_code_india_chat) &nbsp;•&nbsp; [**Website**](https://let-s-code-india.github.io/)
 
 <br/>
 
